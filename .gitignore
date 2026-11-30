@@ -1,0 +1,12 @@
+node_modules
+dist
+dev-dist
+out
+.env
+.env.local
+*.local
+.DS_Store
+# RecipeNLG dataset (large, licence forbids redistribution)
+*.csv
+!scripts/fixtures/*.csv
+data/

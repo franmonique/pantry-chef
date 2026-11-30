@@ -9,4 +9,4 @@ out
 # RecipeNLG dataset (large, licence forbids redistribution)
 *.csv
 !scripts/fixtures/*.csv
-data/
+/data/
